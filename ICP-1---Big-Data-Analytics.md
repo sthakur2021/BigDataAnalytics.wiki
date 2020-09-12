@@ -1,5 +1,5 @@
 1. **Screenshot of the GitHub repository **
-<a>![Github Repository](https://github.com/sthakur2021/BigDataAnalytics/Lab1/Images/ICP1_GithubRepository.png)
+<a>![Github Repository](https://github.com/sthakur2021/BigDataAnalytics/blob/master/Lab1/Images/ICP1_GithubRepository.png)
 2. **Screen shots of code and Data analysis tasks **
 ![ICP1_UsingGoogleColab_1.png](https://github.com/sthakur2021/BigDataAnalytics/blob/master/Lab1/Images/ICP1_UsingGoogleColab_1.png)
 ![ICP1_UsingGoogleColab_2.png](https://github.com/sthakur2021/BigDataAnalytics/blob/master/Lab1/Images/ICP1_UsingGoogleColab_2.png)
